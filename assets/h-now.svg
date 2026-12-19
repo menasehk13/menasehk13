@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="70" viewBox="0 0 1220 70" role="img" aria-label="Right now">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: &quot;SF Mono&quot;, &quot;JetBrains Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; }
+  .fade { animation: fade .9s ease-out both; }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+  @keyframes blink { 0%,50% { opacity: 1; } 51%,100% { opacity: 0; } }
+  
+</style>
+<rect x="0" y="18" width="6" height="34" rx="3" fill="#6366F1"/>
+<text x="22" y="44" class="sans" font-size="28" font-weight="800" fill="#6366F1" letter-spacing="-.5">Right now</text>
+<text x="170" y="44" class="mono" font-size="14" fill="#8B949E">// what I am working on</text>
+</svg>

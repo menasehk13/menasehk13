@@ -1,144 +1,80 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Menaseh Kassahun — Founder @Tagcodi · CTO @Occasio Technologies" width="100%" />
+<a href="https://tagcodi.com"><img src="./assets/banner.svg" alt="Menaseh Kassahun — Founder @Tagcodi · CTO @Occasio Technologies" width="100%" /></a>
 
 <a href="https://tagcodi.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=640&lines=Full-stack+%C2%B7+Mobile+%C2%B7+AI+automation;Building+SaaS+products+people+actually+use;AI+agents+with+n8n%2C+OpenRouter+%26+MCP;Next.js+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+AWS;Software+you+can+own." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=5EEAD4&center=true&vCenter=true&width=680&lines=Full-stack+%C2%B7+Mobile+%C2%B7+AI+automation;I+turn+messy+problems+into+products;AI+agents+with+n8n%2C+OpenRouter+%26+MCP;Next.js+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+AWS;Software+you+can+own." alt="Typing intro" />
 </a>
 
 <p>
-  <a href="https://tagcodi.com"><img src="https://img.shields.io/badge/Tagcodi-Studio-6366F1?style=for-the-badge&logo=codesandbox&logoColor=white" alt="Tagcodi" /></a>
-  <a href="https://occasiotech.ca"><img src="https://img.shields.io/badge/Occasio-CTO-14B8A6?style=for-the-badge&logo=rocket&logoColor=white" alt="Occasio Technologies" /></a>
-  <a href="https://kidyfoundation.ca"><img src="https://img.shields.io/badge/Kidy_Foundation-Tech_Lead-F59E0B?style=for-the-badge&logo=heart&logoColor=white" alt="Kidy Foundation" /></a>
+  <a href="https://tagcodi.com"><img src="https://img.shields.io/badge/Tagcodi-Founder-6366F1?style=for-the-badge&labelColor=0B1022" alt="Tagcodi" /></a>
+  <a href="https://occasiotech.ca"><img src="https://img.shields.io/badge/Occasio-CTO-14B8A6?style=for-the-badge&labelColor=0B1022" alt="Occasio Technologies" /></a>
+  <a href="https://kidyfoundation.ca"><img src="https://img.shields.io/badge/Kidy_Foundation-Tech_Lead-F59E0B?style=for-the-badge&labelColor=0B1022" alt="Kidy Foundation" /></a>
+  <a href="mailto:menasehk38@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Available-22C55E?style=for-the-badge&labelColor=0B1022" alt="Available for hire" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=menasehk13&label=profile%20views&color=6366F1&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=menasehk13&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge&labelColor=0B1022" alt="Profile views" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 👋 About me
+<img src="./assets/h-now.svg" width="100%" alt="Right now" />
 
-I'm a **computer engineer and product builder** who takes ideas from a sketch to a live product — design, code, deployment and the operations around it.
+<img src="./assets/now.svg" width="100%" alt="whoami: Menaseh Kassahun, computer engineer, founder and builder. Now: shipping Aurora Studio at Tagcodi, leading engineering for MyOccasio as CTO, building AI agents with n8n, OpenRouter and Telegram, prototyping an IoT gateway for fuel stations and EV chargers. Open to freelance, contracts and outsourced projects." />
 
-- 🏗️ **Founder of [Tagcodi](https://tagcodi.com)** — an independent software & AI studio building custom software, AI tools and workflow automation for businesses
-- 🎓 **CTO at [Occasio Technologies](https://occasiotech.ca)** — a bilingual (EN/FR) student opportunity platform for Canada: scholarships, grants, internships and jobs
-- 🛣️ **Tech lead at [Kidy Foundation](https://kidyfoundation.ca)** — road safety nonprofit in Canada & Ethiopia (*"Life Has The Right Of Way"*)
-- 🤖 Currently building **AI agents** for marketing, social posting and business ops, plus an **IoT gateway** for fuel-station monitoring
-- 🎨 Also at home in **design and media** — UI, branding, video and 3D
-- 🤝 **Open to freelance & contract work** — happy to show live products in a call
+<img src="./assets/divider.svg" width="100%" />
 
----
-
-## 🚀 Featured work
+<img src="./assets/h-work.svg" width="100%" alt="Featured work" />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌅 Aurora Studio</h3>
-      <p>Multi-channel social media scheduling SaaS — plan, approve and publish across platforms from one dashboard. Live product by Tagcodi.</p>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 MyOccasio</h3>
-      <p>Student & organization workspaces with opportunity matching, a GPA tool and AI-assisted applications. Bilingual EN/FR, CMS-driven public site.</p>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
-      <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-    </td>
+    <td width="50%"><a href="https://tagcodi.com"><img src="./assets/card-aurora.svg" width="100%" alt="Aurora Studio — multi-channel social media scheduler" /></a></td>
+    <td width="50%"><a href="https://occasiotech.ca"><img src="./assets/card-occasio.svg" width="100%" alt="MyOccasio — student opportunity platform" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🛣️ Road Witness</h3>
-      <p>Road-incident reporting platform for Kidy Foundation — turning citizen reports into data for safer roads.</p>
-      <img src="https://img.shields.io/badge/Web-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" />
-      <img src="https://img.shields.io/badge/Mobile-3DDC84?style=flat-square&logo=android&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Business Agents</h3>
-      <p>Automation packages for marketing, social posting and customer ops — with human approval via Telegram before anything goes live.</p>
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-    </td>
+    <td width="50%"><a href="https://kidyfoundation.ca"><img src="./assets/card-roadwitness.svg" width="100%" alt="Road Witness — road incident reporting" /></a></td>
+    <td width="50%"><a href="https://tagcodi.com"><img src="./assets/card-agents.svg" width="100%" alt="AI Business Agents" /></a></td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3>👁️ <a href="https://github.com/menasehk13/AIObstacleDetactionSystem">AI Obstacle Detection System</a></h3>
-      <p>Real-time obstacle detection with computer vision and deep learning.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-    </td>
+    <td colspan="2"><a href="https://github.com/menasehk13/AIObstacleDetactionSystem"><img src="./assets/card-obstacle.svg" width="100%" alt="AI Obstacle Detection System" /></a></td>
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 🛠️ Tech stack
+<img src="./assets/h-stack.svg" width="100%" alt="Tech stack" />
 
-<details open>
-<summary><b>Languages</b></summary>
+<img src="./assets/marquee.svg" width="100%" alt="TypeScript, Next.js, React, Node.js, PostgreSQL, Docker, AWS, Tailwind, Strapi, GitHub Actions, n8n, OpenRouter, Claude and MCP, TensorFlow, Python, Kotlin, Swift, Figma, Blender, Premiere Pro" />
+
+<details>
+<summary><b>🧰 Open the full toolbox</b></summary>
 <br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,swift,c,cpp,r&perline=9" alt="Languages" />
-</p>
+
+| Area | Tools |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,swift,c,cpp,r" /> |
+| **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,androidstudio" /> |
+| **Backend & cloud** | <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,aws,linux,nginx,githubactions" /> |
+| **AI & automation** | <img src="https://skillicons.dev/icons?i=tensorflow" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white" /> |
+| **Design & media** | <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae,blender" /> |
+
 </details>
 
-<details open>
-<summary><b>Frontend & Mobile</b></summary>
-<br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,androidstudio&perline=9" alt="Frontend and mobile" />
-</p>
-</details>
+<img src="./assets/divider.svg" width="100%" />
 
-<details open>
-<summary><b>Backend, Data & Cloud</b></summary>
-<br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,aws,linux,nginx,git,github,githubactions&perline=9" alt="Backend and cloud" />
-</p>
-</details>
-
-<details open>
-<summary><b>AI & Automation</b></summary>
-<br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow&perline=9" alt="TensorFlow" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openrouter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP_servers-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
-  <img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>Design & Media</b></summary>
-<br/>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae,blender&perline=9" alt="Design and media" />
-</p>
-</details>
-
----
-
-## 📊 GitHub activity
+<img src="./assets/h-activity.svg" width="100%" alt="GitHub activity" />
 
 <div align="center">
 
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart" />
+
+<br/>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&background=0D1117&ring=6366F1&fire=14B8A6&currStreakLabel=5EEAD4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" />
-  <img src="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&ring=6366F1&fire=14B8A6&currStreakLabel=0F766E" alt="GitHub streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&background=0B1022&ring=6366F1&fire=14B8A6&currStreakLabel=5EEAD4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D&border_radius=18" />
+  <img src="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&ring=6366F1&fire=14B8A6&currStreakLabel=0F766E&border_radius=18" alt="GitHub streak" width="70%" />
 </picture>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=menasehk13&bg_color=0D1117&color=C9D1D9&line=6366F1&point=5EEAD4&area=true&area_color=6366F1&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" width="100%" />
 
 <br/><br/>
 
@@ -149,11 +85,13 @@ I'm a **computer engineer and product builder** who takes ideas from a sketch to
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## 🤝 Let's connect
+<img src="./assets/h-connect.svg" width="100%" alt="Let's build something" />
 
 <div align="center">
+
+**Got a product idea, an outsourced project or a messy workflow?** I'd love to hear about it.
 
 <a href="https://www.linkedin.com/in/menaseh-kassahun-191976224/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:menasehk38@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -162,6 +100,6 @@ I'm a **computer engineer and product builder** who takes ideas from a sketch to
 
 <br/><br/>
 
-<sub>Built with ☕ between Addis Ababa and Canada · <i>“Software you can own.”</i></sub>
+<sub>Built between Addis Ababa 🇪🇹 and Canada 🇨🇦 · <i>“Software you can own.”</i></sub>
 
 </div>
