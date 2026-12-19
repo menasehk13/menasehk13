@@ -67,21 +67,12 @@
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart" />
-
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&background=0B1022&ring=6366F1&fire=14B8A6&currStreakLabel=5EEAD4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D&border_radius=18" />
   <img src="https://streak-stats.demolab.com?user=menasehk13&hide_border=true&ring=6366F1&fire=14B8A6&currStreakLabel=0F766E&border_radius=18" alt="GitHub streak" width="70%" />
 </picture>
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/menasehk13/menasehk13/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/menasehk13/menasehk13/output/github-snake.svg" alt="Contribution snake" width="100%" />
-</picture>
+<p><a href="https://github.com/menasehk13?tab=overview">View my contribution history on GitHub</a></p>
 
 </div>
 
