@@ -1,16 +1,17 @@
 <div align="center">
 
-<a href="https://tagcodi.com"><img src="./assets/banner.svg" alt="Menaseh Kassahun — Founder @Tagcodi · CTO @Occasio Technologies" width="100%" /></a>
+<a href="https://tagcodi.com/about/founder"><img src="./assets/banner.svg" alt="Menaseh Kassahun · Software engineer in Ethiopia · Founder of Tagcodi and CTO at Occasio Technologies · Open to freelance and contract work" width="100%" /></a>
 
-<a href="https://tagcodi.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=5EEAD4&center=true&vCenter=true&width=680&lines=Full-stack+%C2%B7+Mobile+%C2%B7+AI+automation;I+turn+messy+problems+into+products;AI+agents+with+n8n%2C+OpenRouter+%26+MCP;Next.js+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+AWS;Software+you+can+own." alt="Typing intro" />
-</a>
+### I build software your team can own.
+
+At [Tagcodi](https://tagcodi.com), I build web and mobile apps, automate repetitive tasks, and create AI assistants that answer questions using your team’s documents. You get working software early, plus the code and a guide to running it.
+
+**[Explore my work](https://tagcodi.com/projects)** &nbsp; · &nbsp; **[How I work](https://tagcodi.com/how-we-work)** &nbsp; · &nbsp; **[Get in touch](mailto:menasehk38@gmail.com)**
 
 <p>
   <a href="https://tagcodi.com"><img src="https://img.shields.io/badge/Tagcodi-Founder-6366F1?style=for-the-badge&labelColor=0B1022" alt="Tagcodi" /></a>
   <a href="https://occasiotech.ca"><img src="https://img.shields.io/badge/Occasio-CTO-14B8A6?style=for-the-badge&labelColor=0B1022" alt="Occasio Technologies" /></a>
   <a href="https://kidyfoundation.ca"><img src="https://img.shields.io/badge/Kidy_Foundation-Tech_Lead-F59E0B?style=for-the-badge&labelColor=0B1022" alt="Kidy Foundation" /></a>
-  <a href="mailto:menasehk38@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Available-22C55E?style=for-the-badge&labelColor=0B1022" alt="Available for hire" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=menasehk13&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge&labelColor=0B1022" alt="Profile views" />
@@ -33,7 +34,7 @@
     <td width="50%"><a href="https://occasiotech.ca"><img src="./assets/card-occasio.svg" width="100%" alt="MyOccasio — student opportunity platform" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://kidyfoundation.ca"><img src="./assets/card-roadwitness.svg" width="100%" alt="Road Witness — road incident reporting" /></a></td>
+    <td width="50%"><a href="https://tagcodi.com/contact"><img src="./assets/card-gateway.svg" width="100%" alt="IoT Gateway — prototype for fuel stations and EV chargers. Contact me about the project." /></a></td>
     <td width="50%"><a href="https://tagcodi.com"><img src="./assets/card-agents.svg" width="100%" alt="AI Business Agents" /></a></td>
   </tr>
   <tr>
@@ -91,6 +92,6 @@
 
 <br/><br/>
 
-<sub>Built between Addis Ababa 🇪🇹 and Canada 🇨🇦 · <i>“Software you can own.”</i></sub>
+<sub>Built in Ethiopia 🇪🇹 · <i>“Software you can own.”</i></sub>
 
 </div>
