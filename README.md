@@ -49,16 +49,16 @@ At [Tagcodi](https://tagcodi.com), I build web and mobile apps, automate repetit
 <img src="./assets/marquee.svg" width="100%" alt="TypeScript, Next.js, React, Node.js, PostgreSQL, Docker, AWS, Tailwind, Strapi, GitHub Actions, n8n, OpenRouter, Claude and MCP, TensorFlow, Python, Kotlin, Swift, Figma, Blender, Premiere Pro" />
 
 <details>
-<summary><b>🧰 Open the full toolbox</b></summary>
+<summary><b>🧰 Open the full toolbox</b> &nbsp; · &nbsp; 42 tools across 7 categories</summary>
 <br/>
 
-| Area | Tools |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,swift,c,cpp,r" /> |
-| **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,androidstudio" /> |
-| **Backend & cloud** | <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,aws,linux,nginx,githubactions" /> |
-| **AI & automation** | <img src="https://skillicons.dev/icons?i=tensorflow" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white" /> |
-| **Design & media** | <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae,blender" /> |
+<a href="./assets/toolbox.svg"><img src="./assets/toolbox.svg" width="100%" alt="Languages — TypeScript, JavaScript, Python, C, C++, R. Web &amp; testing — Next.js, React, HTML, CSS, Tailwind, Vitest. Mobile — Kotlin, Swift, Java, Flutter, Dart, Android Studio. Backend &amp; data — Node.js, Go, PostgreSQL, Convex, Firebase, Strapi. Cloud &amp; DevOps — AWS, Docker, Linux, NGINX, Git, GitHub Actions. AI &amp; automation — n8n, OpenRouter, Claude, MCP, TensorFlow, Telegram. Design &amp; media — Figma, Photoshop, Illustrator, Premiere Pro, After Effects, Blender" /></a>
+
+### See the tools in action
+
+- **[LendLoop](https://github.com/menasehk13/lendloop)** pairs a Next.js frontend with Convex and uses Vitest for testing.
+- **[AI Obstacle Detection](https://github.com/menasehk13/AIObstacleDetactionSystem)** uses Python and TensorFlow to detect obstacles in real time.
+- **AI Business Agents** connect n8n and OpenRouter to Telegram so a person can review each post before it goes live.
 
 </details>
 
