@@ -22,7 +22,7 @@ At [Tagcodi](https://tagcodi.com), I build web and mobile apps, automate repetit
 
 <img src="./assets/h-now.svg" width="100%" alt="Right now" />
 
-<img src="./assets/now.svg" width="100%" alt="whoami: Menaseh Kassahun, computer engineer, founder and builder. Now: shipping Aurora Studio at Tagcodi, leading engineering for MyOccasio as CTO, building AI agents with n8n, OpenRouter and Telegram, prototyping an IoT gateway for fuel stations and EV chargers. Open to freelance, contracts and outsourced projects." />
+<img src="./assets/now.svg" width="100%" alt="whoami: Menaseh Kassahun, computer engineer, founder and builder. Now: shipping Aurora Studio at Tagcodi, leading engineering for MyOccasio as CTO, building AI agents with n8n, OpenRouter and Telegram, building Tolo Delivery, a platform for customers, riders, and dispatch teams. Open to freelance, contracts and outsourced projects." />
 
 <img src="./assets/divider.svg" width="100%" />
 
@@ -34,7 +34,7 @@ At [Tagcodi](https://tagcodi.com), I build web and mobile apps, automate repetit
     <td width="50%"><a href="https://occasiotech.ca"><img src="./assets/card-occasio.svg" width="100%" alt="MyOccasio — student opportunity platform" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://tagcodi.com/contact"><img src="./assets/card-gateway.svg" width="100%" alt="IoT Gateway — prototype for fuel stations and EV chargers. Contact me about the project." /></a></td>
+    <td width="50%"><a href="https://tagcodi.com/projects/ferar-delivery-platform"><img src="./assets/card-tolo.svg" width="100%" alt="Tolo Delivery — customer and rider apps with a dispatch console and live delivery tracking" /></a></td>
     <td width="50%"><a href="https://tagcodi.com"><img src="./assets/card-agents.svg" width="100%" alt="AI Business Agents" /></a></td>
   </tr>
   <tr>
